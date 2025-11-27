@@ -1,0 +1,24 @@
+// The 'doctype' keyword defines the document type
+doctype html
+// html tag
+html
+  // head tag
+  head
+    // title tag uses the 'title' variable passed from app.js
+    title= title
+    // link tag
+    link(rel='stylesheet', href='css/style.css')
+  // body tag
+  body
+    // h1 tag uses the 'message' variable
+    h1= message
+    div.nav-links 
+        // List 
+        ul
+          li 
+            //creating the anchor tags
+            a(href='/') Home
+          li 
+            a(href='/service') Service
+          li 
+            a(href='/contact') Contact
